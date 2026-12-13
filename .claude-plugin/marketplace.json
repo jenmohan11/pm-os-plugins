@@ -1,0 +1,16 @@
+{
+  "name": "pm-os-plugins",
+  "owner": { "name": "Jen Mohan" },
+  "metadata": {
+    "description": "Shared Claude plugins for our PM OS.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "house-design-system",
+      "source": "./plugins/house-design-system",
+      "description": "Our shared look and feel: fonts, colours, tone and standard components for every product, prototype and page.",
+      "version": "1.0.0"
+    }
+  ]
+}
